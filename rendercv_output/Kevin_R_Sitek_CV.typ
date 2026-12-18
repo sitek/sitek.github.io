@@ -80,8 +80,8 @@
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
     year: 2026,
-    month: 9,
-    day: 22,
+    month: 12,
+    day: 18,
   ),
 )
 
@@ -374,7 +374,7 @@
 
 #regular-entry(
   [
-    #strong[Motor signals modulate cortical but not subcortical processing of self-initiated sounds]
+    #strong[Motor signals modulate cortical but not early processing of self-initiated sounds]
 
     Raiff, L.†, Butler, G.†, McFarlane, K., Chandrasekaran, B., #strong[Sitek, K.R.]
 
@@ -406,7 +406,7 @@
   [
     #strong[Distinct 7T functional MRI response patterns to stimulus, response, and feedback across dorsal striatum during auditory learning]
 
-    #strong[Sitek, K.R.], Roark, C.L., Helou, L.B., Chandrasekaran, B.
+    #strong[Sitek, K.R.], Roark, C.L., Chandrasekaran, B.
 
   ],
   [
@@ -432,7 +432,7 @@
   [
     #strong[Auditory corticostriatal connections in the human brain]
 
-    #strong[Sitek, K.R.], Helou, L.B., Chandrasekaran, B.
+    #strong[Sitek, K.R.], Roark, C.L., Helou, L.B., Chandrasekaran, B.
 
     #link("https://doi.org/10.1101/2022.08.04.502679")[10.1101\/2022.08.04.502679] (bioRxiv)
 
@@ -776,6 +776,19 @@
 
 #regular-entry(
   [
+    #strong[UT System Rising STARs Award]
+
+    - The University of Texas System
+
+  ],
+  [
+    2026
+
+  ],
+)
+
+#regular-entry(
+  [
     #strong[Aperture Neuro Best Reviewer Award]
 
     - Organization for Human Brain Mapping, Brisbane, Australia
@@ -876,7 +889,7 @@
 
 #regular-entry(
   [
-    #strong[#emph[Aperture Neuro] Editorial Review Board]
+    #strong[#emph[Aperture Neuro] Handling Editor and Editorial Review Board Member]
 
   ],
   [

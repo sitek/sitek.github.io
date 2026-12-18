@@ -1,0 +1,3 @@
+# Tools for building the CV (rendercv_output/) from cv.yaml.
+# Requires Python >= 3.12.
+rendercv[full]==2.8

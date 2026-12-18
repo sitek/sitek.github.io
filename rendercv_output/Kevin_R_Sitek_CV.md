@@ -196,7 +196,7 @@ Moya, B., **Sitek, K.R.**, Roy, A., Chandrasekaran, B., Sarkar, A.
 
 
 
-## **Motor signals modulate cortical but not subcortical processing of self-initiated sounds**
+## **Motor signals modulate cortical but not early processing of self-initiated sounds**
 
 in review
 
@@ -220,7 +220,7 @@ Medina, M.C., Reddy, N.H., Bright, M.G., **Sitek, K.R.**
 
 in revision
 
-**Sitek, K.R.**, Roark, C.L., Helou, L.B., Chandrasekaran, B.
+**Sitek, K.R.**, Roark, C.L., Chandrasekaran, B.
 
 
 
@@ -236,7 +236,7 @@ Llanos, F.†, **Sitek, K.R.**†, Feng, G., Chandrasekaran, B.
 
 in revision
 
-**Sitek, K.R.**, Helou, L.B., Chandrasekaran, B.
+**Sitek, K.R.**, Roark, C.L., Helou, L.B., Chandrasekaran, B.
 
 [10.1101/2022.08.04.502679](https://doi.org/10.1101/2022.08.04.502679) (bioRxiv)
 
@@ -464,6 +464,14 @@ Tarabichi, O., Kozin, E.D., Kanumuri, V.V., Barber, S., Ghosh, S., **Sitek, K.R.
 
 
 # Awards and Honors
+## **UT System Rising STARs Award**
+
+2026
+
+- The University of Texas System
+
+
+
 ## **Aperture Neuro Best Reviewer Award**
 
 2025
@@ -523,7 +531,7 @@ Tarabichi, O., Kozin, E.D., Kanumuri, V.V., Barber, S., Ghosh, S., **Sitek, K.R.
 
 
 # Service
-## ***Aperture Neuro* Editorial Review Board**
+## ***Aperture Neuro* Handling Editor and Editorial Review Board Member**
 
 2026—present
 
