@@ -137,7 +137,7 @@ cv:
         journal: arXiv
         doi: 10.48550/arXiv.2609.13319
         date: "2026"
-      - title: "Motor signals modulate cortical but not subcortical processing of self-initiated sounds"
+      - title: "Motor signals modulate cortical but not early processing of self-initiated sounds"
         authors:
           - "Raiff, L.†"
           - "Butler, G.†"
@@ -160,7 +160,6 @@ cv:
         authors:
           - "**Sitek, K.R.**"
           - Roark, C.L.
-          - Helou, L.B.
           - Chandrasekaran, B.
         date: "in revision"
       - title: "The recognition and comprehension of speech sound patterns show a mechanistic dissociation along the ventral and dorsal streams"
@@ -173,6 +172,7 @@ cv:
       - title: "Auditory corticostriatal connections in the human brain"
         authors:
           - "**Sitek, K.R.**"
+          - Roark, C.L.
           - Helou, L.B.
           - Chandrasekaran, B.
         journal: bioRxiv
@@ -383,6 +383,10 @@ cv:
           - "Karen Linares Mendoza (2022, University of Pittsburgh; Now pursuing undergraduate studies at Johns Hopkins University)"
 
     awards_and_honors:
+      - name: "UT System Rising STARs Award"
+        date: "2026"
+        highlights:
+          - "The University of Texas System"
       - name: "Aperture Neuro Best Reviewer Award"
         date: "2025"
         highlights:
@@ -411,7 +415,7 @@ cv:
           - "Harvard University, Derek Bok Center for Teaching and Learning"
 
     service:
-      - name: "*Aperture Neuro* Editorial Review Board"
+      - name: "*Aperture Neuro* Handling Editor and Editorial Review Board Member"
         date: "2026—present"
       - name: "*Frontiers in Language Sciences* Review Editor"
         date: "2022—present"
